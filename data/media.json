@@ -41,5 +41,10 @@
   "thymus1022-711995": {"w": 960, "h": 1200, "colour": "#242424", "still": false, "cell": 39},
   "xruturaj-311375": {"w": 1200, "h": 900, "colour": "#d2b179", "still": false, "cell": 40},
   "notjazii-327035": {"w": 1200, "h": 675, "colour": "#a4b7da", "still": true, "cell": 41},
-  "abhinavflac-600263": {"w": 1200, "h": 675, "colour": "#f88e22", "still": false, "cell": 42}
+  "abhinavflac-600263": {"w": 1200, "h": 675, "colour": "#f88e22", "still": false, "cell": 42},
+  "tetsuoai-848238": {"w": 1200, "h": 675, "colour": "#225e4b", "still": false, "cell": 43},
+  "marginsystems-313435": {"w": 900, "h": 1200, "colour": "#20161a", "still": false, "cell": 44},
+  "nicolamanzini-809289": {"w": 1200, "h": 812, "colour": "#68aba3", "still": false, "cell": 45},
+  "marginsystems-501659": {"w": 1200, "h": 675, "colour": "#513225", "still": false, "cell": 46},
+  "camperaigg-730259": {"w": 1200, "h": 675, "colour": "#6e2721", "still": false, "cell": 47}
 }
